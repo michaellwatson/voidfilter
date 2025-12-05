@@ -1,0 +1,10 @@
+^C:\USERS\DEVEL\ONEDRIVE\DOCUMENTS\GITHUB\VOIDFILTER\BUILD\_DEPS\JUCE-BUILD\TOOLS\CMAKEFILES\53CC8589C91F697765FDD669820258B7\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-src -BC:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/tools --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/tools/JUCE.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

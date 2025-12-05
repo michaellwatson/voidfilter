@@ -1,0 +1,58 @@
+{
+  "Name": "VoidFilter",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "VoidFilter",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB56666C7456666C74",
+      "Category": "Audio Module Class",
+      "Name": "VoidFilter",
+      "Vendor": "VoidFilter",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.7.8",
+      "Sub Categories": [
+        "Fx",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD56666C7456666C74",
+      "Category": "Component Controller Class",
+      "Name": "VoidFilter",
+      "Vendor": "VoidFilter",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.7.8",
+      "Sub Categories": [
+        "Fx",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF01C0DEF00D56666C7456666C74",
+      "Category": "Plugin Compatibility Class",
+      "Name": "VoidFilter",
+      "Vendor": "VoidFilter",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.7.8",
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

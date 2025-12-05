@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/cmake_install.cmake",
+		"C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/cmake_install.cmake",
+		"C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/modules/cmake_install.cmake",
+		"C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/extras/Build/cmake_install.cmake",
+		"C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/extras/Build/juceaide/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

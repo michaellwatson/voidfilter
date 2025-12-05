@@ -1,0 +1,20 @@
+^C:\USERS\DEVEL\ONEDRIVE\DOCUMENTS\GITHUB\VOIDFILTER\BUILD\CMAKEFILES\1FECF8372906916951BD0CED8F3D45BD\VOIDFILTER_RESOURCES.RC.RULE
+setlocal
+_deps\juce-build\tools\extras\Build\juceaide\juceaide_artefacts\Debug\juceaide.exe rcfile C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/VoidFilter_artefacts/JuceLibraryCode/Info.txt C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/VoidFilter_artefacts/JuceLibraryCode/VoidFilter_resources.rc
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DEVEL\ONEDRIVE\DOCUMENTS\GITHUB\VOIDFILTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/devel/OneDrive/Documents/GitHub/voidfilter -BC:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build --check-stamp-file C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

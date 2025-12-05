@@ -1,0 +1,14 @@
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/VoidFilter.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/VoidFilter_All.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/VoidFilter_Standalone.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/VoidFilter_rc_lib.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/VoidFilter_VST3.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/juce_vst3_helper.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/INSTALL.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/CMakeFiles/INSTALL.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/modules/CMakeFiles/INSTALL.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/extras/Build/CMakeFiles/INSTALL.dir
+C:/Users/devel/OneDrive/Documents/GitHub/voidfilter/build/_deps/juce-build/extras/Build/juceaide/CMakeFiles/INSTALL.dir
