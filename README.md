@@ -1,6 +1,12 @@
 # VoidFilter
 
+[VoidFilter](https://raw.githubusercontent.com/michaellwatson/voidfilter/refs/heads/main/images/voidfilter.png)
+
 A stable highpass/lowpass/bandpass filter VST plugin built with JUCE, featuring smooth parameter automation, zero-delay feedback (ZDF) state variable filter topology, and professional-grade stability guarantees.
+
+Link to the VST
+
+https://github.com/michaellwatson/voidfilter/raw/refs/heads/main/build/VoidFilter_artefacts/Release/VST3/VoidFilter.vst3/Contents/x86_64-win/VoidFilter.vst3
 
 ## Features
 
